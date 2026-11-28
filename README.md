@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🥗 NBTI 유형 검사
+<img src="web/public/og.png" alt="NBTI 유형 검사 — 생활습관으로 알아보는 나의 영양 유형" width="100%">
 
 ### 생활습관 분석 기반 맞춤 영양 개선 서비스 · Nutrient + MBTI
 
@@ -10,11 +10,13 @@
 ![period](https://img.shields.io/badge/기간-2026.10.29_~_11.10-20C997?style=for-the-badge)
 ![web](https://img.shields.io/badge/Vite_+_React-웹앱-646CFF?style=for-the-badge)
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
 **[🔗 서비스 바로가기 · matchum.vercel.app](https://matchum.vercel.app)**
 
 <br>
 
-[프로젝트 소개](#-프로젝트-소개) · [핵심 결과](#-핵심-결과) · [분석 흐름](#-분석-흐름) · [폴더 구조](#-폴더-구조) · [실행 방법](#-실행-방법) · [팀원](#-팀원) · [발표자료](#-발표자료)
+[프로젝트 소개](#-프로젝트-소개) · [서비스 화면](#-서비스-화면) · [핵심 결과](#-핵심-결과) · [분석 흐름](#-분석-흐름) · [폴더 구조](#-폴더-구조) · [실행 방법](#-실행-방법) · [팀원](#-팀원) · [발표자료](#-발표자료)
 
 </div>
 
@@ -30,6 +32,29 @@
 | ② 개인 결과 | 원하는 사용자 | 내 응답으로 예측한 영양소별 기준 미만·초과 가능성, 챙겨 먹으면 좋은 음식, 관련 건강기능식품 표시 정보, 약사 상담 메모 |
 
 > 결과는 조사 참여자와 비교한 경향 안내이며 의료적 진단이나 처방을 대신하지 않습니다. 건강기능식품은 순위·가격 없이 식약처 표시 정보만 보여 줍니다.
+
+<br>
+
+## 📱 서비스 화면
+
+<table>
+  <tr>
+    <td align="center" width="20%"><img src="docs/screens/01_start.png" alt="시작"></td>
+    <td align="center" width="20%"><img src="docs/screens/02_survey.png" alt="설문"></td>
+    <td align="center" width="20%"><img src="docs/screens/03_type_result.png" alt="유형 결과"></td>
+    <td align="center" width="20%"><img src="docs/screens/04_personal_result.png" alt="개인 결과"></td>
+    <td align="center" width="20%"><img src="docs/screens/05_supplements.png" alt="관련 제품"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>시작</b></sub></td>
+    <td align="center"><sub><b>생활습관 설문</b></sub></td>
+    <td align="center"><sub><b>① 유형 결과</b><br>12개 유형 중 내 유형</sub></td>
+    <td align="center"><sub><b>② 개인 결과</b><br>살펴볼 영양소·음식</sub></td>
+    <td align="center"><sub><b>관련 제품</b><br>식약처 표시 정보</sub></td>
+  </tr>
+</table>
+
+<sub>캡처는 예시 응답(30대 여성, <code>scripts/capture_screens.py</code>의 예시값)으로 만든 화면입니다. 실제 사람 자료는 쓰지 않았습니다.</sub>
 
 <br>
 
@@ -155,11 +180,15 @@ npm run build    # 배포용 빌드 (dist/)
 
 [📄 발표자료 PDF 내려받기](docs/presentation/slides.pdf) · 본편 65장, 참고자료 27장
 
-[표지 · 도입](#표지--도입) · [01 데이터 소개 및 전처리](#01-데이터-소개-및-전처리) · [02 생활습관 유형 분석](#02-생활습관-유형-분석) · [03 유형별 영양 특성 분석](#03-유형별-영양-특성-분석) · [04 개인별 영양 위험 예측](#04-개인별-영양-위험-예측) · [05 맞춤 개선안 및 영양 정보 제공](#05-맞춤-개선안-및-영양-정보-제공) · [06 웹 서비스 구현](#06-웹-서비스-구현) · [07 시연](#07-시연) · [08 의의 및 한계](#08-의의-및-한계) · [참고자료](#참고자료)
+장마다 눌러서 펼칠 수 있습니다.
 
 ### 표지 · 도입
 
 <img src="docs/presentation/slides/slide-01.jpg" alt="슬라이드 1" width="100%">
+
+<details>
+<summary><b>도입</b> · 6장</summary>
+<br>
 
 <img src="docs/presentation/slides/slide-02.jpg" alt="슬라이드 2" width="100%">
 
@@ -173,7 +202,11 @@ npm run build    # 배포용 빌드 (dist/)
 
 <img src="docs/presentation/slides/slide-07.jpg" alt="슬라이드 7" width="100%">
 
-### 01 데이터 소개 및 전처리
+</details>
+
+<details>
+<summary><b>01 데이터 소개 및 전처리</b> · 4장</summary>
+<br>
 
 <img src="docs/presentation/slides/slide-08.jpg" alt="슬라이드 8" width="100%">
 
@@ -183,7 +216,11 @@ npm run build    # 배포용 빌드 (dist/)
 
 <img src="docs/presentation/slides/slide-11.jpg" alt="슬라이드 11" width="100%">
 
-### 02 생활습관 유형 분석
+</details>
+
+<details>
+<summary><b>02 생활습관 유형 분석</b> · 8장</summary>
+<br>
 
 <img src="docs/presentation/slides/slide-12.jpg" alt="슬라이드 12" width="100%">
 
@@ -201,7 +238,11 @@ npm run build    # 배포용 빌드 (dist/)
 
 <img src="docs/presentation/slides/slide-19.jpg" alt="슬라이드 19" width="100%">
 
-### 03 유형별 영양 특성 분석
+</details>
+
+<details>
+<summary><b>03 유형별 영양 특성 분석</b> · 13장</summary>
+<br>
 
 <img src="docs/presentation/slides/slide-20.jpg" alt="슬라이드 20" width="100%">
 
@@ -229,7 +270,11 @@ npm run build    # 배포용 빌드 (dist/)
 
 <img src="docs/presentation/slides/slide-32.jpg" alt="슬라이드 32" width="100%">
 
-### 04 개인별 영양 위험 예측
+</details>
+
+<details>
+<summary><b>04 개인별 영양 위험 예측</b> · 8장</summary>
+<br>
 
 <img src="docs/presentation/slides/slide-33.jpg" alt="슬라이드 33" width="100%">
 
@@ -247,7 +292,11 @@ npm run build    # 배포용 빌드 (dist/)
 
 <img src="docs/presentation/slides/slide-40.jpg" alt="슬라이드 40" width="100%">
 
-### 05 맞춤 개선안 및 영양 정보 제공
+</details>
+
+<details>
+<summary><b>05 맞춤 개선안 및 영양 정보 제공</b> · 16장</summary>
+<br>
 
 <img src="docs/presentation/slides/slide-41.jpg" alt="슬라이드 41" width="100%">
 
@@ -281,17 +330,29 @@ npm run build    # 배포용 빌드 (dist/)
 
 <img src="docs/presentation/slides/slide-56.jpg" alt="슬라이드 56" width="100%">
 
-### 06 웹 서비스 구현
+</details>
+
+<details>
+<summary><b>06 웹 서비스 구현</b> · 2장</summary>
+<br>
 
 <img src="docs/presentation/slides/slide-57.jpg" alt="슬라이드 57" width="100%">
 
 <img src="docs/presentation/slides/slide-58.jpg" alt="슬라이드 58" width="100%">
 
-### 07 시연
+</details>
+
+<details>
+<summary><b>07 시연</b> · 1장</summary>
+<br>
 
 <img src="docs/presentation/slides/slide-59.jpg" alt="슬라이드 59" width="100%">
 
-### 08 의의 및 한계
+</details>
+
+<details>
+<summary><b>08 의의 및 한계</b> · 6장</summary>
+<br>
 
 <img src="docs/presentation/slides/slide-60.jpg" alt="슬라이드 60" width="100%">
 
@@ -304,6 +365,8 @@ npm run build    # 배포용 빌드 (dist/)
 <img src="docs/presentation/slides/slide-64.jpg" alt="슬라이드 64" width="100%">
 
 <img src="docs/presentation/slides/slide-65.jpg" alt="슬라이드 65" width="100%">
+
+</details>
 
 ### 참고자료
 
